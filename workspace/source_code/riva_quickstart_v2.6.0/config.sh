@@ -65,7 +65,7 @@ MODEL_DEPLOY_KEY=""
 # are inspected and optimized for deployment. The optimized versions are
 # stored in $riva_model_loc/models. The riva server exclusively uses these
 # optimized versions.
-riva_model_loc="/home/tosin/Documents/End-to-End-NLP/workspace/results/questions_answering/export_riva"
+riva_model_loc="~/End-to-End-NLP/workspace/results/questions_answering/export_riva"
 #riva_model_loc="riva-model-repo"
 
 if [[ $riva_target_gpu_family == "tegra" ]]; then
